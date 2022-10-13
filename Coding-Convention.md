@@ -73,22 +73,22 @@ void change_events()
 # 클래스
 ```
 class Thread {
-private:
-	int initialFd;
-	
-protected:
-	nfds_t index;
-
-public:
-	const bool RUN = true;
-	const bool END = false;
-
 public:
 	int get_initial_fd() const;
 	void set_initial_fd(int initialFd);
 
 	int get_index() const;
 	void set_index(nfds_t index);
+
+public:
+	static void add_thread(Thread *thread);
+	static void run_threads();
+
+	Thread(int fd, short events);
+	virtual ~Thread();
+
+protected:
+	short revents();
 
 private:
 	virtual bool run() = 0;
@@ -99,15 +99,16 @@ private:
 	void rm_thread(nfds_t index);
 	void realign_threads();
 
-protected:
-	short revents();
-
 public:
-	static void add_thread(Thread *thread);
-	static void run_threads();
+	const bool RUN = true;
+	const bool END = false;
 
-	Thread(int fd, short events);
-	virtual ~Thread();
+protected:
+	nfds_t index;
+
+private:
+	int initialFd;
+	
 };
 ```
 
