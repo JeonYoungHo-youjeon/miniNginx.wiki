@@ -77,7 +77,6 @@ class Thread
 public:
 	int get_initial_fd() const;
 	void set_initial_fd(int initialFd);
-
 	int get_index() const;
 	void set_index(nfds_t index);
 
