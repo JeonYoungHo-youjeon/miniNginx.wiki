@@ -114,20 +114,19 @@ private:
 
 클래스 명은 파스칼 표기법을 사용하여 적는다.
 
-같은 접근 지정자여도 변수와 함수는 구별해서 적고, 함수 중 getter/setter 도 구별해서 적는다.
-
-getter/setter 는 ***반드시*** 만든다. 하나의 변수에 get/set 을 묶어서 만들고 각 변수마다 줄바꿈을 해준다.
+getter/setter 는 ***반드시*** 만든다.
 
 하나의 분류 안에서 구분할만한 함수나 변수들이 있는 경우 줄바꿈을 해준다.
 
 클래스 안의 변수/함수의 순서는 아래와 같은 순서로 적는다.
-- private 변수
-- protected 변수
-- public 변수
-- getter/setter 
-- private 함수
-- protected 함수
 - public 함수
+- protected 함수
+- private 함수
+- public 변수
+- protected 변수
+- private 변수
+
+static 함수들은 늘 가장 위에 적고, getter/setter 는 구분하여 적는다.
 
 
 
