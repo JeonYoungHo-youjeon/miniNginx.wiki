@@ -5,6 +5,8 @@
 
 # include <iostream>
 
+# include "Config.hpp"
+
 # define PRINTFUNC std::cout << " <" << __func__ << ">" << std::endl
 
 std::string strrevents(short revents);
