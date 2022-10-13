@@ -151,9 +151,9 @@ void exit_with_perror(const string& msg)
 
 # 변수 등
 ```
-	int serverSocket;
-	struct sockaddr_in serverAddr;
-	const int PRINT_INT = 1;
+int serverSocket;
+struct sockaddr_in serverAddr;
+const int PRINT_INT = 1;
 ```
 
 
