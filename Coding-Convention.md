@@ -72,7 +72,8 @@ void change_events()
 
 # 클래스
 ```
-class Thread {
+class Thread 
+{
 public:
 	int get_initial_fd() const;
 	void set_initial_fd(int initialFd);
