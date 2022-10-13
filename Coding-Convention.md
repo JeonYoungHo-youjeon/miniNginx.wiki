@@ -80,7 +80,6 @@ public:
 	int get_index() const;
 	void set_index(nfds_t index);
 
-public:
 	static void add_thread(Thread *thread);
 	static void run_threads();
 
