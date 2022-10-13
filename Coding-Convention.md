@@ -75,13 +75,13 @@ void change_events()
 class Thread 
 {
 public:
+	static void add_thread(Thread *thread);
+	static void run_threads();
+
 	int get_initial_fd() const;
 	void set_initial_fd(int initialFd);
 	int get_index() const;
 	void set_index(nfds_t index);
-
-	static void add_thread(Thread *thread);
-	static void run_threads();
 
 	Thread(int fd, short events);
 	virtual ~Thread();
