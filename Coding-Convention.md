@@ -144,7 +144,9 @@ void exit_with_perror(const string& msg)
 
 단어와 단어 사이에 _ 를 붙인다.
 
-함수명에 대문자는 사용하지 않고 소문자만 사용한다.
+함수명에 대문자는 사용하지 않고 소문자만 사용한다. 
+
+단, getter/setter의 경우 변수명을 그대로 사용한다. (ex. get_statusCode)
 
 함수가 인자를 받지 않는 경우 void는 생략한다.
 
